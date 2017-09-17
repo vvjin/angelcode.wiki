@@ -24,9 +24,10 @@
        result
     %>
 * #{} 利用tag拼接脚本
+    <%=
 
-	<%=
-    		result=''
+
+       result=''
     		index=0
     		item["columns"].each do
     			|column|
