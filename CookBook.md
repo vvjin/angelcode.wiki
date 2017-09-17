@@ -12,8 +12,8 @@
 
 # 循环标签 
 * 函数循环
-    <%=
        
+       <%=
        begin    
           pm.item_list.each(){
             |item|
@@ -22,7 +22,7 @@
        rescue=>ex    
        end
        result
-    %>
+       %>
 * #{} 利用tag拼接脚本
     <%=
 
