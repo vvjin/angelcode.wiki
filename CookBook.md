@@ -24,6 +24,7 @@
        result
        %>
 * #{} 利用tag拼接脚本
+
        <%=
        result=''
     		index=0
