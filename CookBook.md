@@ -8,7 +8,7 @@
 <%=StringUtil.toCamel(pm.name)%>
 `
 # 循环标签 
-`
+* 
 <%=
    result=""
    begin    
@@ -20,7 +20,8 @@
    end
    result
 %>
-`	<%=
+* 
+	<%=
     		result=''
     		index=0
     		item["columns"].each do
