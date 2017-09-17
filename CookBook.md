@@ -11,29 +11,25 @@
 `
 <%=
    result=""
-   begin
-      
+   begin    
       pm.item_list.each(){
         |item|
         result=add_item_tag(pm,ref,item)
       }
-   rescue=>ex
-      
+   rescue=>ex    
    end
    result
 %>
-`
-	<%=
+`	<%=
     		result=''
     		index=0
-    		
     		item["columns"].each do
     			|column|
     			begin 
     			index=index+1
     			result= result + "    
     @Test
-    public void #{method["method_name"]}_Test_#{index}() {
+    public void #{column["name"]}_Test_#{index}() {
     	
     }
     		"
@@ -44,5 +40,4 @@
     		end
     		result
     %>`
-
 `
