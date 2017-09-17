@@ -11,9 +11,9 @@
 ***
 
 # 循环标签 
-* 
+* 函数循环
     <%=
-       result=""
+       
        begin    
           pm.item_list.each(){
             |item|
@@ -23,25 +23,19 @@
        end
        result
     %>
-* 
+* #{} 利用tag拼接脚本
+
 	<%=
     		result=''
     		index=0
     		item["columns"].each do
     			|column|
     			begin 
-    			index=index+1
-    			result= result + "    
-    @Test
-    public void #{column["name"]}_Test_#{index}() {
-    	
-    }
-    		"
-				rescue => err  
-					puts "error found in Test script."
-					p err
-				end
+    			  index=index+1
+    			  result= "#{result}  #{column["name"]} "
+			rescue => err  		
+			  p err
+			end
     		end
     		result
-    %>`
-`
+    %>
