@@ -1,12 +1,18 @@
 本文档用来记录angel maker 脚本语言的用法
 # 基本标签
-`
-<%=pm.name%>
 
-<%=StringUtil.toCamel(pm.name)%>
+* <%=pm.name%>
 
-<%=StringUtil.toCamel(pm.name)%>
-`
+* <%=StringUtil.toCamel(pm.name)%>
+
+* <%=StringUtil.toCamel(pm.name)%>
+
+* #{AdapterUtil.get_type("java",column["type"])} 
+
+* #{StringUtil.to_camel_instance(column["name"])}
+
+* #{StringUtil.to_camel(column["name"])}
+
 
 ***
 
