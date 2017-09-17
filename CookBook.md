@@ -7,19 +7,22 @@
 
 <%=StringUtil.toCamel(pm.name)%>
 `
+
+***
+
 # 循环标签 
 * 
-<%=
-   result=""
-   begin    
-      pm.item_list.each(){
-        |item|
-        result=add_item_tag(pm,ref,item)
-      }
-   rescue=>ex    
-   end
-   result
-%>
+    <%=
+       result=""
+       begin    
+          pm.item_list.each(){
+            |item|
+            result=add_item_tag(pm,ref,item)
+          }
+       rescue=>ex    
+       end
+       result
+    %>
 * 
 	<%=
     		result=''
